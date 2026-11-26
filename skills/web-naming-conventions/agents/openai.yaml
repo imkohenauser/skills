@@ -1,4 +1,0 @@
-interface:
-  display_name: "Web Naming Conventions"
-  short_description: "Choose consistent names for web projects"
-  default_prompt: "Use $web-naming-conventions to review these web-project names and recommend consistent alternatives."
