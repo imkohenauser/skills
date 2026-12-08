@@ -17,6 +17,9 @@ npx skills update web-naming-conventions
 # 日本語のスキル（開発）
 npx skills update commit-ja
 
+# 日本語のスキル（画面）
+npx skills update review-accessibility-ja
+
 # 日本語のスキル（文章の見直し）
 npx skills update inanimate-subjects-ja
 npx skills update long-modifiers-ja
@@ -27,7 +30,7 @@ npx skills update review-terms-ja
 
 | Skill | Task | Invocation |
 | --- | --- | --- |
-| [review-accessibility](skills/review-accessibility/SKILL.md) | Review interface accessibility. | Automatic or explicit |
+| [review-accessibility](skills/review-accessibility/SKILL.md) | Apply baseline accessibility constraints when building or reviewing interfaces. | Automatic or explicit |
 | [web-naming-conventions](skills/web-naming-conventions/SKILL.md) | Choose, review, and rename web-project names. | Automatic or explicit |
 
 ### 日本語のスキル
@@ -37,6 +40,12 @@ npx skills update review-terms-ja
 | スキル | 用途 | 起動 |
 | --- | --- | --- |
 | [commit-ja](skills/commit-ja/SKILL.md) | 日本語のConventional Commitメッセージを作成し、依頼があればコミットする | 自動または明示 |
+
+#### 画面
+
+| スキル | 用途 | 起動 |
+| --- | --- | --- |
+| [review-accessibility-ja](skills/review-accessibility-ja/SKILL.md) | 画面や操作の実装・見直しで基本の制約を確かめる。案件の動作要件を優先し、適合のための属性追加はしない | 自動または明示 |
 
 #### 文章の見直し
 
