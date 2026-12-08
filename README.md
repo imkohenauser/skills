@@ -14,13 +14,11 @@ npx skills add imkohenauser/skills
 npx skills update review-accessibility
 npx skills update web-naming-conventions
 
-# 日本語のスキル（開発）
+# 開発の日本語のスキル
 npx skills update commit-ja
-
-# 日本語のスキル（画面）
 npx skills update review-accessibility-ja
 
-# 日本語のスキル（文章の見直し）
+# 文章の日本語のスキル
 npx skills update inanimate-subjects-ja
 npx skills update long-modifiers-ja
 npx skills update review-terms-ja
