@@ -1,5 +1,5 @@
 ---
-name: long-modifiers-ja
+name: ja-long-modifiers
 description: 日本語の文章で、名詞の前に長い説明（連体修飾）が並んで読みにくくなっている箇所を見つけて直すときに使う。文章全体の推敲や語調・構成の調整には使わない。
 license: MIT
 ---

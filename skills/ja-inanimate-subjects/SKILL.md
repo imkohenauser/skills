@@ -1,5 +1,5 @@
 ---
-name: inanimate-subjects-ja
+name: ja-inanimate-subjects
 description: AIが書いた日本語で、英語の構文が残った無生物主語（「それは〜に見える」「〜を可能にする」など）を見つけて自然な日本語に直すときに使う。文章全体の推敲や語調・構成の調整には使わない。
 license: MIT
 ---
