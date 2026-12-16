@@ -1,5 +1,5 @@
 ---
-name: review-terms-ja
+name: ja-review-terms
 description: 日本語の用語選び、訳語の確認、用語の意味違い・表記揺れを見直すときに使う。文章全体の推敲や語調・構成の調整には使わない。
 license: MIT
 ---

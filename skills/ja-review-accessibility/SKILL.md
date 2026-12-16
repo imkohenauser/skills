@@ -1,5 +1,5 @@
 ---
-name: review-accessibility-ja
+name: ja-review-accessibility
 description: 画面や操作の実装・修正・見直しで、アクセシビリティの基本の制約を確かめるときに使う。操作、フォーカス、フォーム、動的な画面更新を扱うときや、a11y、スクリーンリーダー、キーボード操作、コントラストの確認を求められたときに読む。画面や操作に関わらない作業では使わない。
 license: MIT
 ---
